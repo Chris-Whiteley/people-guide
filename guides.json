@@ -1,0 +1,7 @@
+[
+  {"title":"Timesheets", "keywords":["timesheet","timesheets","hours","time"], "guidance":"Open the timesheet portal, enter your hours and submit them for approval. Ask your project manager which project code to use.", "contact":"Project manager or timesheet support", "link":"https://example.com/timesheets"},
+  {"title":"Holiday", "keywords":["holiday","holidays","leave","vacation"], "guidance":"Open the leave portal, choose your dates and request approval. Check whether your project also needs to be notified.", "contact":"Your manager or HR support", "link":"https://example.com/leave"},
+  {"title":"Benefits", "keywords":["benefit","benefits","pension","insurance"], "guidance":"Open the benefits portal and review the options and any applicable change dates.", "contact":"Benefits team", "link":"https://example.com/benefits"},
+  {"title":"Payroll bank details", "keywords":["bank","payroll","salary","payment"], "guidance":"Use the secure payroll portal to update your details. Contact payroll to ask when a change will take effect. Do not enter bank details into this assistant.", "contact":"Payroll team", "link":"https://example.com/payroll"},
+  {"title":"Mandatory training", "keywords":["training","course","courses","learning"], "guidance":"Visit the training portal to view and complete your assigned courses.", "contact":"Learning and development team", "link":"https://example.com/training"}
+]
